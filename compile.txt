@@ -1,0 +1,17 @@
+# Fully AOT-compiled (cmd package compile -m speed -f). Stock state was "quicken".
+# Restore: adb shell cmd package compile -m quicken -f <pkg>  (--reset is refused to the shell)
+com.sony.walkman.highresmediaplayer
+com.sony.walkman.soundeffectapp
+com.sony.walkman.funccore
+com.sony.walkman.izmaudiomanager
+com.sony.walkman.izmdevicemanager
+com.sony.walkman.volumectrlpanel
+com.sony.walkman.batteryctrlservice
+com.sony.walkman.storagemonitorservice
+com.sony.walkman.audioinfoextractor
+com.android.settings
+com.android.systemui
+com.android.launcher3
+com.android.providers.media
+com.android.mtp
+local.walkman.home

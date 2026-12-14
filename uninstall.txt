@@ -1,0 +1,48 @@
+# Removed for user 0 (pm uninstall --user 0). Restore: adb shell cmd package install-existing <pkg>
+# -- online and unused apps (on the author's unit these were already disabled) --
+com.android.chrome
+com.android.contacts
+com.google.android.apps.docs
+com.google.android.apps.maps
+com.google.android.apps.photos
+com.google.android.apps.wellbeing
+com.google.android.apps.work.oobconfig
+com.google.android.calculator
+com.google.android.calendar
+com.google.android.deskclock
+com.google.android.gm
+com.google.android.googlequicksearchbox
+com.google.android.inputmethod.pinyin
+com.google.android.inputmethod.latin
+com.google.android.music
+com.google.android.videos
+com.google.android.youtube
+com.sony.walkman.DeviceHelpWebSiteJpn
+jp.co.labelgate.moratouch
+jp.co.sonymusic.moraqualitasmobile
+# -- A: Google services --
+com.android.vending
+com.google.android.gms
+com.google.android.gms.policy_sidecar_aps
+com.google.android.gsf
+com.google.android.partnersetup
+com.google.android.onetimeinitializer
+com.google.android.configupdater
+# -- B: unused resident / bundled apps --
+com.android.providers.calendar
+com.google.android.syncadapters.contacts
+com.sony.walkman.storedemo
+com.sony.walkman.logdumper
+com.google.android.backuptransport
+com.google.android.apps.restore
+com.google.android.feedback
+com.android.printspooler
+com.android.bips
+com.google.android.printservice.recommendation
+com.android.wallpaper.livepicker
+com.example.android.livecubes
+com.android.dreams.basic
+com.android.egg
+com.google.android.marvin.talkback
+com.google.android.tts
+com.sony.songpal.mdr
